@@ -12,7 +12,7 @@ function animatePlace(section: HTMLElement) {
 
   const opening = chapterTimeline(title);
   liftTitle(opening, title, 0);
-  unveilPhoto(opening, studio, 0.25);
+  unveilPhoto(opening, studio, 0.12);
   revealChapterCopy(section);
 }
 

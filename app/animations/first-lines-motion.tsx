@@ -12,7 +12,7 @@ function animateFirstLines(section: HTMLElement) {
 
   const opening = chapterTimeline(title);
   unveilPhoto(opening, drawing, 0);
-  liftTitle(opening, title, 0.28);
+  liftTitle(opening, title, 0.15);
   revealChapterCopy(section);
 }
 

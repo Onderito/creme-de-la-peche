@@ -10,17 +10,17 @@ function animateCharlotteIntro(header: HTMLElement) {
   if (!title || !subtitle) return;
 
   const timeline = gsap.timeline({
-    scrollTrigger: { trigger: title, start: "top 65%", once: true },
+    scrollTrigger: { trigger: title, start: "top 85%", once: true },
     defaults: { ease: "power3.out" },
   });
 
   timeline
     .from(title.querySelectorAll(`.${styles.introLine}`), {
       yPercent: 150,
-      duration: 0.95,
-      stagger: 0.12,
+      duration: 0.8,
+      stagger: 0.08,
     })
-    .from(subtitle, { y: 12, opacity: 0, duration: 0.65 }, 0.36);
+    .from(subtitle, { y: 12, opacity: 0, duration: 0.6 }, 0.2);
 }
 
 export function CharlotteIntroMotion() {

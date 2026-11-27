@@ -13,7 +13,7 @@ function animateFaq(section: HTMLElement) {
     duration: 0.85,
     stagger: 0.1,
     ease: "power3.out",
-    scrollTrigger: { trigger: title, start: "top 72%", once: true },
+    scrollTrigger: { trigger: title, start: "top 85%", once: true },
   });
 
   const questions = section.querySelector(`.${styles.questions}`);

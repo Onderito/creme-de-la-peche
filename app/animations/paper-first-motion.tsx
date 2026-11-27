@@ -10,13 +10,13 @@ function animatePaperFirst(section: HTMLElement) {
   const link = section.querySelector("a");
   if (!title || !link) return;
 
-  const timeline = chapterTimeline(title, "top 65%");
+  const timeline = chapterTimeline(title);
   liftTitle(timeline, title, 0);
   timeline
     .from(section.querySelectorAll("p > span"), {
-      y: 12, opacity: 0, duration: 0.65, stagger: 0.09,
-    }, 0.36)
-    .from(link, { opacity: 0, duration: 0.55 }, 0.63);
+      y: 12, opacity: 0, duration: 0.6, stagger: 0.08,
+    }, 0.2)
+    .from(link, { opacity: 0, duration: 0.5 }, 0.35);
 }
 
 export function PaperFirstMotion({ children }: { children: ReactNode }) {

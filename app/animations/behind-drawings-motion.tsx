@@ -14,7 +14,7 @@ function animateBehindDrawings(section: HTMLElement) {
 
   const opening = chapterTimeline(title);
   liftTitle(opening, title, 0);
-  unveilPhoto(opening, portrait, 0.22);
+  unveilPhoto(opening, portrait, 0.12);
 
   const closeUp = chapterTimeline(detail);
   unveilPhoto(closeUp, detail, 0);
@@ -22,7 +22,7 @@ function animateBehindDrawings(section: HTMLElement) {
     clipPath: "inset(0% 0% 0% 0%)",
     duration: 0.7,
     clearProps: "clipPath",
-  }, 0.42);
+  }, 0.3);
 
   revealChapterCopy(section);
 }
