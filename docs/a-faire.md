@@ -13,9 +13,8 @@
 - [ ] **Bascule du domaine** : faire pointer `cremedelapeche.shop` vers Vercel (le site Next). Côté Shopify, ajouter
       un sous-domaine (ex. `checkout.cremedelapeche.shop`) et le définir comme domaine principal : sinon l’URL de
       checkout renvoyée par Shopify pointera vers le site Next et le paiement cassera. Tester un checkout complet après.
-- [ ] **Lien « Account »** : une fois le domaine basculé, `cremedelapeche.shop/account` n’existera plus côté Shopify.
-      Récupérer l’URL du compte client Shopify (Admin → Paramètres → Comptes clients, ex. `shopify.com/<id>/account`)
-      et remplacer `shopUrl/account` dans `app/components/site-header.tsx` et `app/components/site-footer.tsx`.
+- [x] **Lien « Account »** : pointe vers `https://shopify.com/52299661499/account` (`lib/shopify/account-url.ts`),
+      qui reste valable après la bascule. Juste vérifier qu'il marche une fois le domaine basculé.
 - [ ] **Google Search Console** (compte Google de la cliente) :
       1. Vérifier si une propriété existe déjà (ancienne boutique Shopify).
       2. Sinon, ajouter une propriété « Domaine » `cremedelapeche.shop` et coller l’enregistrement TXT fourni par

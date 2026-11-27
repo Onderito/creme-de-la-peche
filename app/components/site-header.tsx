@@ -3,8 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { collectionLinks } from "@/lib/shopify/collection-pages";
-
-const shopUrl = "https://cremedelapeche.shop";
+import { accountUrl } from "@/lib/shopify/account-url";
 
 export function SiteHeader({ home = false, cartCount }: { home?: boolean; cartCount?: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -110,10 +109,10 @@ export function SiteHeader({ home = false, cartCount }: { home?: boolean; cartCo
             <div className="mobile-collections-label">Collections</div>
             <div className="mobile-collections-links">{collectionLinks.map((item) => <Link key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</Link>)}</div>
             <Link href="/#charlotte" onClick={() => setMenuOpen(false)}>My story</Link>
-            <a href={`${shopUrl}/account`} onClick={() => setMenuOpen(false)}>Account</a>
+            <a href={accountUrl} onClick={() => setMenuOpen(false)}>Account</a>
           </nav>
         </div>
-        <a className="desktop-account" href={`${shopUrl}/account`}>Account</a>
+        <a className="desktop-account" href={accountUrl}>Account</a>
         <Link className="cart-link" href="/cart">Cart{cartCount}</Link>
       </div>
     </header>

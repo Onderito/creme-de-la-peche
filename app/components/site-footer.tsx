@@ -1,8 +1,8 @@
 import { FooterMotion } from "../animations/footer-motion";
 import styles from "./site-footer.module.css";
 import { getLegalLinks } from "@/lib/shopify/policy-service";
+import { accountUrl } from "@/lib/shopify/account-url";
 
-const shopUrl = "https://cremedelapeche.shop";
 const contactUrl = "mailto:charlottesteenhuis@hotmail.com";
 
 const groups = [
@@ -19,7 +19,7 @@ const groups = [
     links: [
       { label: "My story", href: "/#charlotte" },
       { label: "FAQ", href: "/#faq" },
-      { label: "Account", href: `${shopUrl}/account` },
+      { label: "Account", href: accountUrl },
     ],
   },
 ];
