@@ -9,8 +9,8 @@
 
 ## En dernier : domaine et compte client (à faire ensemble)
 
-- [ ] **SITE_URL** : `SITE_URL=https://cremedelapeche.shop` dans les variables Production de Vercel.
-- [ ] **Bascule du domaine** : faire pointer `cremedelapeche.shop` vers Vercel (le site Next). Côté Shopify, ajouter
+- [x] **SITE_URL** : `SITE_URL=https://cremedelapeche.shop` dans les variables Production de Vercel.
+- [x] **Bascule du domaine** (27/11/2026 : `@` en A vers Vercel, AAAA Shopify supprimé, `www` en CNAME Vercel avec redirection 308, `checkout.cremedelapeche.shop` domaine principal Shopify) : faire pointer `cremedelapeche.shop` vers Vercel (le site Next). Côté Shopify, ajouter
       un sous-domaine (ex. `checkout.cremedelapeche.shop`) et le définir comme domaine principal : sinon l’URL de
       checkout renvoyée par Shopify pointera vers le site Next et le paiement cassera. Tester un checkout complet après.
 - [x] **Lien « Account »** : pointe vers `https://shopify.com/52299661499/account` (`lib/shopify/account-url.ts`),
