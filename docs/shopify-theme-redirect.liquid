@@ -1,0 +1,20 @@
+{%- comment -%}
+  Sends visitors of the old Shopify theme (checkout.cremedelapeche.shop) to the new site.
+  Paste right after <head> in layout/theme.liquid (Online Store → Themes → Edit code).
+  Checkout and customer accounts don't use this layout, so payment keeps working.
+  The theme editor is left alone so the theme can still be opened in the admin.
+  Only install it once every DNS cache sees cremedelapeche.shop on Vercel: while a visitor's
+  resolver still returns Shopify's old IP, Shopify sends them back here and the page loops forever.
+{%- endcomment -%}
+{%- unless request.design_mode -%}
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var site = "https://cremedelapeche.shop";
+      var path = location.pathname.replace(/\/+$/, "") || "/";
+      // Same path on the new site when it exists there, otherwise the home page.
+      var known = /^\/(cart|products\/[^/]+|collections\/(creme-de-la-peche|prints|shop|artworks)|collections\/[^/]+\/products\/[^/]+|policies\/(refund-policy|shipping-policy|privacy-policy|terms-of-service))$/;
+      location.replace(site + (known.test(path) ? path : "/"));
+    })();
+  </script>
+{%- endunless -%}
