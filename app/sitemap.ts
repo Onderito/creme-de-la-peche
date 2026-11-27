@@ -15,7 +15,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...collectionLinks.map(({ href }) => ({ url: absoluteUrl(href), priority: 0.8 })),
     ...products.map((product) => ({
       url: absoluteUrl(productPath(product.handle)),
-      ...(product.featuredImage ? { images: [socialImage(product.featuredImage).url] } : {}),
+      // Next writes image URLs into the XML as-is, so the query string's "&" must be escaped here.
+      ...(product.featuredImage ? { images: [socialImage(product.featuredImage).url.replaceAll("&", "&amp;")] } : {}),
       priority: 0.7,
     })),
     ...legalLinks.map(({ href }) => ({ url: absoluteUrl(href), priority: 0.2 })),
