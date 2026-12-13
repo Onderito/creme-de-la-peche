@@ -47,8 +47,8 @@ export function MeetCharlotte() {
         <div className={`${styles.copy} ${styles.behindCopy}`}>
           <h4>A lifelong instinct.</h4>
           <p>
-            I’ve been drawing for as long as I can remember. Over time, it
-            became more than something I loved doing. It became my work.
+            Drawing was never a decision. It’s simply how I make sense of what
+            I see, and over time it became my work.
           </p>
         </div>
       </BehindDrawingsMotion>
@@ -68,8 +68,8 @@ export function MeetCharlotte() {
         <div className={`${styles.copy} ${styles.firstCopy}`}>
           <h4>It started at home.</h4>
           <p>
-            Three years ago, I decided to see if I could make a living from my
-            art. I started from my apartment, with my own drawings.
+            I’ve been drawing since I was a little girl. A year ago, I opened my
+            shop from my own apartment, with my own drawings.
           </p>
         </div>
       </FirstLinesMotion>
@@ -84,9 +84,6 @@ export function MeetCharlotte() {
         </p>
         <Link className="collection-button" href="/collections/creme-de-la-peche">
           Explore my originals
-          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M4 16 16 4M5 4h11v11" />
-          </svg>
         </Link>
       </PaperFirstMotion>
 
@@ -105,7 +102,7 @@ export function MeetCharlotte() {
         <div className={`${styles.copy} ${styles.placeCopy}`}>
           <h4>Room to grow.</h4>
           <p>
-            A year later, I opened my own studio. It gave me a place to draw,
+            Since then, I opened my own studio. It gave me a place to draw,
             tattoo and welcome the people who connect with my work.
           </p>
         </div>

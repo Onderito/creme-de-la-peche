@@ -1,4 +1,6 @@
 .section {
+  /* Respiration entre l’intro, les trois chapitres et la pause « Paper first ». */
+  --charlotte-rhythm: clamp(64px, 6vw, 100px);
   padding: 0 var(--page-gutter) 43px;
   color: var(--foreground);
   background: var(--background);
@@ -11,7 +13,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-bottom: clamp(64px, 6vw, 100px);
+  margin-bottom: var(--charlotte-rhythm);
   text-align: center;
 }
 
@@ -99,16 +101,16 @@
 
 .copy h4 {
   margin: 0;
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 600;
-  line-height: 1.375;
+  line-height: 1.4;
   letter-spacing: -0.02em;
 }
 
 .copy p {
-  margin: 8px 0 0;
-  font-size: 18px;
-  line-height: 1.38889;
+  margin: 10px 0 0;
+  font-size: 16px;
+  line-height: 1.45;
   letter-spacing: -0.02em;
   text-wrap: pretty;
 }
@@ -151,8 +153,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-top: clamp(64px, 6vw, 100px);
-  margin-bottom: clamp(64px, 6vw, 100px);
+  margin-block: var(--charlotte-rhythm);
   padding-block: clamp(96px, 12vw, 180px);
   text-align: center;
 }
@@ -193,27 +194,33 @@
 .placeCopy { grid-column: 9 / -1; grid-row: 1; margin-top: 28.06713vw; }
 
 @media (max-width: 700px) {
-  .section { padding-bottom: 60px; }
+  .section { --charlotte-rhythm: 104px; padding-bottom: 60px; }
   .introTitle { font-size: clamp(32px, 9vw, 63px); line-height: 0.95; }
   .chapter { column-gap: 12px; }
   .chapterTitle { font-size: clamp(48px, 13.333vw, 80px); line-height: 0.92; }
-  .behindTitle { grid-column: 1 / -1; grid-row: 1; margin-bottom: 24px; }
+  /*
+   * Rythme éditorial mobile, identique dans les trois chapitres :
+   * titre pleine largeur → 28px → image pleine largeur → 32px → bloc de texte,
+   * ce dernier toujours sur la même colonne.
+   */
+  .behindTitle { grid-column: 1 / -1; grid-row: 1; margin-bottom: 28px; }
   .wallImage { grid-column: 5 / -1; grid-row: 3; margin-top: -24px; }
   .portraitImage { grid-column: 1 / -1; grid-row: 2; margin-top: 0; }
   .signature { grid-column: 2 / span 3; grid-row: 3; margin: 12px 0 0; font-size: 20px; }
+
+  .copy { grid-column: 1 / span 10; }
   .copy h4 { font-size: 18px; line-height: 1.4; }
-  .copy p { font-size: 14px; line-height: 1.6; }
-  .behindCopy { grid-column: 1 / -1; grid-row: 4; margin-top: 28px; }
-  .behindCopy h4 { font-size: 20px; }
-  .behindCopy p { font-size: 16px; line-height: 1.6; }
-  .firstLines { margin-top: 100px; }
-  .firstTitle { grid-column: 1 / -1; grid-row: 1; margin: 0 0 24px; }
-  .drawingImage { grid-column: 3 / -1; grid-row: 2; }
-  .firstCopy { grid-column: 1 / span 9; grid-row: 3; margin-top: 28px; }
+  .copy p { margin-top: 8px; font-size: 14px; line-height: 1.6; }
+
+  .behindCopy { grid-row: 4; margin-top: 32px; }
+  .firstLines { margin-top: var(--charlotte-rhythm); }
+  .firstTitle { grid-column: 1 / -1; grid-row: 1; margin: 0 0 28px; }
+  .drawingImage { grid-column: 1 / -1; grid-row: 2; }
+  .firstCopy { grid-row: 3; margin-top: 32px; }
   .paperPause { padding-block: 96px; }
   .paperCopy { margin-top: 24px; font-size: 18px; }
-  .placeTitle { grid-column: 1 / -1; grid-row: 1; width: 100%; margin: 0 0 24px; white-space: normal; text-wrap: balance; }
+  .placeTitle { grid-column: 1 / -1; grid-row: 1; width: 100%; margin: 0 0 28px; white-space: normal; text-wrap: balance; }
   .placeTitle > .introLineMask { width: auto; }
-  .galleryImage { grid-column: 1 / span 10; grid-row: 2; }
-  .placeCopy { grid-column: 3 / -1; grid-row: 3; margin-top: 28px; }
+  .galleryImage { grid-column: 1 / -1; grid-row: 2; }
+  .placeCopy { grid-row: 3; margin-top: 32px; }
 }
