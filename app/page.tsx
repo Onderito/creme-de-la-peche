@@ -43,9 +43,6 @@ export default function Home() {
             </p>
             <div className="hero-button-mask"><a className="collection-button" href="#collections">
               Explore my collections
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M4 16 16 4M5 4h11v11" />
-              </svg>
             </a></div>
           </div>
         </div>

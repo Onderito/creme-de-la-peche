@@ -32,14 +32,12 @@
 .contact {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   margin-top: 20px;
   font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 5px;
 }
 
-.contact svg { width: 14px; height: 14px; stroke: currentColor; stroke-width: 1; }
 .navigation { min-width: 0; }
 .navTitle { margin: 0 0 12px; font-size: 14px; font-weight: 600; line-height: 1.5; }
 .navigation ul { margin: 0; padding: 0; list-style: none; }

@@ -181,7 +181,6 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
   min-height: 44px;
   margin-top: 30px;
   padding: 12px 15px;
@@ -195,13 +194,6 @@ a:focus-visible {
 
 .collection-button:hover { background: #dedbd5; }
 .collection-button:active { transform: scale(0.96); }
-
-.collection-button svg {
-  width: 13px;
-  height: 13px;
-  stroke: currentColor;
-  stroke-width: 1;
-}
 
 .hero-artwork {
   position: relative;
