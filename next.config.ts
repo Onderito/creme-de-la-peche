@@ -13,9 +13,9 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    remotePatterns: [
-      { protocol: "https", hostname: "cdn.shopify.com", pathname: "/s/files/**" },
-    ],
+    // Redimensionnement délégué au CDN Shopify (voir image-loader.ts).
+    loader: "custom",
+    loaderFile: "./image-loader.ts",
   },
 };
 
