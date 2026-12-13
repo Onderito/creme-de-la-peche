@@ -584,9 +584,9 @@ a:focus-visible {
     padding-top: 18px;
   }
 
-  .hero-copy h1 { margin-bottom: 16px; font-size: clamp(48px, 13vw, 80px); }
-  .hero-description { font-size: 12px; }
-  .collection-button { margin-top: 20px; }
+  .hero-copy h1 { margin-bottom: 24px; font-size: clamp(48px, 13vw, 80px); }
+  .hero-description { font-size: 16px; }
+  .collection-button { margin-top: 40px; }
   .studio { padding-top: 80px; }
 
   .studio-story p {
@@ -606,10 +606,13 @@ a:focus-visible {
   .site-header { padding-right: 16px; padding-left: 16px; }
 }
 
+/* Écrans courts (iPhone SE et compagnie) : le hero doit tenir d'un bloc,
+   donc l'avant-bouton se resserre de 40px à 24px. */
 @media (max-width: 700px) and (max-height: 680px) {
   .hero-panel { padding-bottom: 18px; }
   .hero-copy h1 { font-size: clamp(42px, 12vw, 65px); }
-  .collection-button { margin-top: 14px; }
+  .hero-copy h1 { margin-bottom: 16px; }
+  .collection-button { margin-top: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
