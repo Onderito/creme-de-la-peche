@@ -25,6 +25,15 @@ export function unveilPhoto(timeline: gsap.core.Timeline, photo: Element, at: nu
   }, at);
 }
 
+/** Le mot manuscrit s’écrit de gauche à droite, comme une signature. */
+export function writeScript(timeline: gsap.core.Timeline, script: Element, at: number) {
+  timeline.fromTo(script, { clipPath: "inset(0% 100% 0% 0%)" }, {
+    clipPath: "inset(0% 0% 0% 0%)",
+    duration: 0.7,
+    clearProps: "clipPath",
+  }, at);
+}
+
 export function revealChapterCopy(section: HTMLElement) {
   const copy = section.querySelector(`.${styles.copy}`);
   if (!copy) return;

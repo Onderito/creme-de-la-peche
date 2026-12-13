@@ -88,16 +88,22 @@
 
 .behindTitle { grid-column: 1 / span 5; grid-row: 1; white-space: nowrap; }
 
-.signature {
+/* Les trois accents manuscrits du chapitrage, dans la main de Charlotte. */
+.signature,
+.firstNote,
+.placeNote {
   z-index: 3;
-  grid-column: 4 / span 2;
   grid-row: 1;
-  margin: 43vw 0 0;
+  margin: 0;
   color: #fff;
   font-family: var(--font-oooh-baby), cursive;
   font-size: 24px;
   line-height: 29px;
 }
+
+.signature { grid-column: 4 / span 2; margin-top: 43vw; }
+.firstNote { grid-column: 1 / span 3; margin-top: 16vw; }
+.placeNote { grid-column: 9 / span 3; margin-top: 23vw; }
 
 .copy h4 {
   margin: 0;
@@ -213,14 +219,22 @@
   .copy p { margin-top: 8px; font-size: 14px; line-height: 1.6; }
 
   .behindCopy { grid-row: 4; margin-top: 32px; }
+
+  .firstNote,
+  .placeNote {
+    grid-column: 1 / span 6;
+    grid-row: 3;
+    margin-top: 28px;
+    font-size: 20px;
+  }
   .firstLines { margin-top: var(--charlotte-rhythm); }
   .firstTitle { grid-column: 1 / -1; grid-row: 1; margin: 0 0 28px; }
   .drawingImage { grid-column: 1 / -1; grid-row: 2; }
-  .firstCopy { grid-row: 3; margin-top: 32px; }
+  .firstCopy { grid-row: 4; margin-top: 14px; }
   .paperPause { padding-block: 96px; }
   .paperCopy { margin-top: 24px; font-size: 18px; }
   .placeTitle { grid-column: 1 / -1; grid-row: 1; width: 100%; margin: 0 0 28px; white-space: normal; text-wrap: balance; }
   .placeTitle > .introLineMask { width: auto; }
   .galleryImage { grid-column: 1 / -1; grid-row: 2; }
-  .placeCopy { grid-row: 3; margin-top: 32px; }
+  .placeCopy { grid-row: 4; margin-top: 14px; }
 }

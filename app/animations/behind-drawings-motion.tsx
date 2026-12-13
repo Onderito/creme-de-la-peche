@@ -2,7 +2,7 @@
 
 import type { ReactNode } from "react";
 import { useSectionMotion } from "./section-motion";
-import { chapterTimeline, liftTitle, revealChapterCopy, unveilPhoto } from "./charlotte-chapter";
+import { chapterTimeline, liftTitle, revealChapterCopy, unveilPhoto, writeScript } from "./charlotte-chapter";
 import styles from "../components/meet-charlotte.module.css";
 
 function animateBehindDrawings(section: HTMLElement) {
@@ -18,11 +18,7 @@ function animateBehindDrawings(section: HTMLElement) {
 
   const closeUp = chapterTimeline(detail);
   unveilPhoto(closeUp, detail, 0);
-  closeUp.fromTo(signature, { clipPath: "inset(0% 100% 0% 0%)" }, {
-    clipPath: "inset(0% 0% 0% 0%)",
-    duration: 0.7,
-    clearProps: "clipPath",
-  }, 0.3);
+  writeScript(closeUp, signature, 0.3);
 
   revealChapterCopy(section);
 }

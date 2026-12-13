@@ -65,6 +65,7 @@ export function MeetCharlotte() {
         <h3 id="first-lines-title" className={`${styles.chapterTitle} ${styles.firstTitle}`}>
           <ChapterLine>The First Lines</ChapterLine>
         </h3>
+        <p className={styles.firstNote}>Day one.</p>
         <div className={`${styles.copy} ${styles.firstCopy}`}>
           <h4>It started at home.</h4>
           <p>
@@ -99,6 +100,7 @@ export function MeetCharlotte() {
         <h3 id="place-title" className={`${styles.chapterTitle} ${styles.placeTitle}`}>
           <ChapterLine>A Place of My Own</ChapterLine>
         </h3>
+        <p className={styles.placeNote}>At last.</p>
         <div className={`${styles.copy} ${styles.placeCopy}`}>
           <h4>Room to grow.</h4>
           <p>
