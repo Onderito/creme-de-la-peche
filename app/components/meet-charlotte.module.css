@@ -222,19 +222,26 @@
 
   .firstNote,
   .placeNote {
-    grid-column: 1 / span 6;
     grid-row: 3;
     margin-top: 28px;
     font-size: 20px;
   }
+
+  /*
+   * Les photos sont pleine largeur, donc la diagonale se joue sur le texte :
+   * au chapitre 2 le mot part à droite et le bloc reste à gauche,
+   * au chapitre 3 c’est l’inverse.
+   */
+  .firstNote { grid-column: 6 / -1; text-align: right; }
+  .placeNote { grid-column: 1 / span 7; }
   .firstLines { margin-top: var(--charlotte-rhythm); }
   .firstTitle { grid-column: 1 / -1; grid-row: 1; margin: 0 0 28px; }
   .drawingImage { grid-column: 1 / -1; grid-row: 2; }
-  .firstCopy { grid-row: 4; margin-top: 14px; }
+  .firstCopy { grid-column: 1 / span 10; grid-row: 4; margin-top: 14px; }
   .paperPause { padding-block: 96px; }
   .paperCopy { margin-top: 24px; font-size: 18px; }
   .placeTitle { grid-column: 1 / -1; grid-row: 1; width: 100%; margin: 0 0 28px; white-space: normal; text-wrap: balance; }
   .placeTitle > .introLineMask { width: auto; }
   .galleryImage { grid-column: 1 / -1; grid-row: 2; }
-  .placeCopy { grid-row: 4; margin-top: 14px; }
+  .placeCopy { grid-column: 3 / -1; grid-row: 4; margin-top: 14px; }
 }
