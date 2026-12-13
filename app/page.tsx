@@ -38,7 +38,7 @@ export default function Home() {
               <span className="hero-line-mask"><span className="hero-line">Art to keep.</span></span>
             </h1>
             <p className="hero-description">
-              <span className="hero-line-mask"><span className="hero-line">My drawings, from paper to prints and pieces you can wear.</span></span>
+              <span className="hero-line-mask"><span className="hero-line">From paper to prints and pieces to wear.</span></span>
               <span className="hero-line-mask"><span className="hero-line">Feminine, sensual, a little bold.</span></span>
             </p>
             <div className="hero-button-mask"><a className="collection-button" href="#collections">
