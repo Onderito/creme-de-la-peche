@@ -10,6 +10,8 @@ import type { ImageLoaderProps } from "next/image";
  * vignettes produit…). Les fichiers locaux sont renvoyés tels quels.
  */
 export default function shopifyImageLoader({ src, width }: ImageLoaderProps): string {
+  // Les fichiers servis depuis /public sont déjà au bon format et à la bonne
+  // taille : ils portent `unoptimized` et ne passent pas par ce loader.
   if (!src.startsWith("https://cdn.shopify.com/")) return src;
   const url = new URL(src);
   url.searchParams.set("width", String(width));

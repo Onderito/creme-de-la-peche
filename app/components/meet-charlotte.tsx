@@ -32,6 +32,7 @@ export function MeetCharlotte() {
             fill
             className={styles.wallPhoto}
             sizes="(max-width: 700px) 65vw, 33vw"
+            unoptimized
           />
         </div>
         <div className={styles.portraitImage}>
@@ -41,6 +42,7 @@ export function MeetCharlotte() {
             fill
             className={styles.portraitPhoto}
             sizes="(max-width: 700px) 100vw, 58vw"
+            unoptimized
           />
         </div>
         <p className={styles.signature}>Charlotte</p>
@@ -60,6 +62,7 @@ export function MeetCharlotte() {
             alt="Over Charlotte’s shoulder as she adds pencil details to a portrait"
             fill
             sizes="(max-width: 700px) 85vw, 50vw"
+            unoptimized
           />
         </div>
         <h3 id="first-lines-title" className={`${styles.chapterTitle} ${styles.firstTitle}`}>
@@ -95,6 +98,7 @@ export function MeetCharlotte() {
             alt="Charlotte at her studio table, surrounded by her original pencil drawings"
             fill
             sizes="(max-width: 700px) 85vw, 66vw"
+            unoptimized
           />
         </div>
         <h3 id="place-title" className={`${styles.chapterTitle} ${styles.placeTitle}`}>
