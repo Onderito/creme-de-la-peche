@@ -4,8 +4,16 @@
 
 - [x] **Mentions légales** : statut, adresse du siège, SIRET, téléphone et n° de TVA remplis.
 - [x] **Adresse** : siège du 52 rue du Commerce retenu pour les mentions légales.
-- [ ] **Politique de livraison** : la rédiger dans l’admin Shopify (Paramètres → Politiques → Politique d’expédition).
-      Le lien « Shipping » apparaît automatiquement dans le footer dès qu’elle est remplie (cache d’environ 1 h).
+- [ ] **Politique de livraison** : texte prêt à coller dans `politique-expedition.md`, à enregistrer dans l’admin
+      Shopify (Paramètres → Politiques → Politique d’expédition). Le lien « Shipping » apparaît automatiquement dans
+      le footer dès qu’elle est remplie (cache d’environ 1 h).
+- [ ] **Tarifs d’expédition dans Shopify** (Paramètres → Expédition et livraison) : zone « Europe » à 5 €, reste du
+      monde à 20 €, pas de livraison offerte à partir d’un montant. Sinon le checkout contredira le site.
+- [ ] **Adresse de la boutique Shopify** : elle contient encore « 1 Rue des Sables » ; Charlotte expédie du 52 rue du
+      Commerce. À corriger dans Paramètres → Détails de la boutique (adresse de l’expéditeur et des factures).
+- [ ] **Politique de confidentialité Shopify** : le modèle n’a jamais été complété. Elle affiche encore
+      « 1 Rue des Sables, 58200 Cosne-Cours-sur-Loire, Frankrijk », « [email address] » et « [DATE] ». Remplacer par
+      le 52 rue du Commerce, charlottesteenhuis@hotmail.com et la date de mise à jour.
 
 ## En dernier : domaine et compte client (à faire ensemble)
 
@@ -27,6 +35,22 @@
 - [x] **Marques déposées** (Bugs Bunny, Ariel, Black Panther) : signalé. La cliente vendait déjà ces pièces avant la
       refonte ; décision qui lui revient.
 - [x] « Bon à petit » : nom volontaire, on garde.
+- [x] **Livraison** (réponses reçues le 26/12/2026) : expédition sous environ 7 jours, environ 7 jours de production
+      pour les vêtements imprimés à la demande, 5 € pour l’Europe et 20 € pour tous les autres pays, pas de franchise
+      de port, douane à la charge du client, originaux et tirages emballés par elle, vêtements en sachet plastique,
+      colis perdu ou abîmé remboursé ou remplacé.
+- [ ] **Transporteur et suivi** : « ça dépend de là où ça doit être livré ». Aucun numéro de suivi n’est promis nulle
+      part pour l’instant. Lui demander si un suivi est systématiquement fourni, et par quel transporteur.
+- [ ] **Tranché par défaut faute de réponse, à lui faire valider** (26/12/2026) :
+      - *Périmètre du tarif à 5 €* : l’Union européenne seule. Le Royaume-Uni et la Suisse passent à 20 €, ce qui fait
+        coïncider la frontière du tarif avec celle de la douane.
+      - *Délai des vêtements* : « environ deux semaines avant l’envoi », la lecture la plus prudente des 7 jours de
+        production qui s’ajoutent aux 7 jours d’expédition.
+      - *Colis abîmé* : à signaler sous 14 jours après réception. *Colis non arrivé* : sous 30 jours après l’envoi.
+        Formulé comme une demande, suivie de « This does not affect the rights you have under the law » : réduire la
+        garantie légale de conformité serait illicite en vente aux particuliers, un délai sec serait donc inopposable.
+- [ ] **Prestataire d’impression** : Textildruck Europa n’a pas été confirmé explicitement. Rien dans le site ne le
+      nomme, c’est sans conséquence tant qu’on n’en parle pas.
 
 ## Catalogue Shopify (vérifié le 18/11/2026, 309 produits)
 

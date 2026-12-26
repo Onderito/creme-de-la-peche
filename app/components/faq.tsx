@@ -24,8 +24,21 @@ const questions = [
   {
     id: "shipping",
     question: "Where do you ship, and how long does it take?",
-    // The current shipping policy does not list destinations or lead times.
-    answer: "Delivery options and shipping costs are shown at checkout for your address. If you need your order by a particular date, please get in touch with me before ordering.",
+    // Tarifs et délais de Charlotte ; périmètre « Europe » et délai des vêtements tranchés par défaut (a-faire.md).
+    // Transporteur et suivi non confirmés : ne rien promettre là-dessus.
+    answer: "I ship worldwide: shipping is €5 within the European Union and €20 to every other country, including the UK and Switzerland, whatever the size of your order. Originals and prints are sent within about 7 days. Pieces to wear are printed for you after you order, so please allow about two weeks before yours is sent. If you need your order by a particular date, please get in touch with me before ordering.",
+  },
+  {
+    id: "customs",
+    question: "Will I pay customs charges?",
+    // Charlotte accepte que les frais de douane soient à la charge du client hors UE.
+    answer: "Orders shipped outside the European Union may be charged customs duties and import taxes on arrival. These are set by your own country and are payable by you, on top of the shipping cost.",
+  },
+  {
+    id: "damaged",
+    question: "What if my parcel is damaged, or never arrives?",
+    // Délais de réclamation tranchés par défaut, à faire valider par Charlotte (a-faire.md).
+    answer: "Please tell me as soon as you can: within 14 days of delivery if your parcel arrives damaged, or if it has still not arrived 30 days after it was sent. Write to me at charlottesteenhuis@hotmail.com and I will either refund you or send you another print, artwork or piece to wear, whichever you prefer. This does not affect the rights you have under the law.",
   },
   {
     id: "sizing",
