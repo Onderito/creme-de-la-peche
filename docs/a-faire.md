@@ -39,13 +39,14 @@
       pour les vêtements imprimés à la demande, 5 € pour l’Europe et 20 € pour tous les autres pays, pas de franchise
       de port, douane à la charge du client, originaux et tirages emballés par elle, vêtements en sachet plastique,
       colis perdu ou abîmé remboursé ou remplacé.
-- [ ] **Transporteur et suivi** : « ça dépend de là où ça doit être livré ». Aucun numéro de suivi n’est promis nulle
-      part pour l’instant. Lui demander si un suivi est systématiquement fourni, et par quel transporteur.
-- [ ] **Tranché par défaut faute de réponse, à lui faire valider** (26/12/2026) :
+- [x] **Numéro de suivi** : systématique, confirmé le 26/12/2026 (« Oui ils reçoivent un numéro de suivi »). Annoncé
+      dans la FAQ, sur la fiche produit et dans la politique d’expédition. Le transporteur, lui, dépend toujours de la
+      destination : ne le nommer nulle part.
+- [x] **Arbitrages validés par elle** le 26/12/2026, après avoir été tranchés par défaut faute de réponse :
       - *Périmètre du tarif à 5 €* : l’Union européenne seule. Le Royaume-Uni et la Suisse passent à 20 €, ce qui fait
         coïncider la frontière du tarif avec celle de la douane.
       - *Délai des vêtements* : « environ deux semaines avant l’envoi », la lecture la plus prudente des 7 jours de
-        production qui s’ajoutent aux 7 jours d’expédition.
+        production qui s’ajoutent aux 7 jours d’expédition. Si la production est plus rapide en vrai, raccourcir.
       - *Colis abîmé* : à signaler sous 14 jours après réception. *Colis non arrivé* : sous 30 jours après l’envoi.
         Formulé comme une demande, suivie de « This does not affect the rights you have under the law » : réduire la
         garantie légale de conformité serait illicite en vente aux particuliers, un délai sec serait donc inopposable.

@@ -1,15 +1,14 @@
 # Politique d’expédition — texte à coller dans Shopify
 
-Réponses de Charlotte reçues par mail le 26 décembre 2026. La page
-`/policies/shipping-policy` du front reprend automatiquement le texte enregistré
-dans Shopify (Paramètres → Politiques → Politique d’expédition) ; le lien
-« Shipping » apparaît dans le footer dès que la politique est remplie, avec un
-cache d’environ 1 h. Tant qu’elle est vide, la page renvoie 404.
+Réponses de Charlotte reçues par mail le 26 décembre 2026, arbitrages et suivi
+confirmés par elle le même jour. La page `/policies/shipping-policy` du front
+reprend automatiquement le texte enregistré dans Shopify (Paramètres →
+Politiques → Politique d’expédition) ; le lien « Shipping » apparaît dans le
+footer dès que la politique est remplie, avec un cache d’environ 1 h. Tant
+qu’elle est vide, la page renvoie 404.
 
-Le texte ci-dessous ne s’engage ni sur le transporteur, ni sur un numéro de
-suivi : ce point n’est pas tranché. Le périmètre du tarif à 5 €, le délai des
-vêtements et les délais de réclamation sont des valeurs par défaut choisies
-faute de réponse, à faire valider par Charlotte (voir `a-faire.md`).
+Le texte ci-dessous ne nomme aucun transporteur : il varie selon la destination.
+Le numéro de suivi, lui, est systématique et peut donc être annoncé.
 
 ## Texte à coller (en anglais, comme le reste du site)
 
@@ -30,6 +29,11 @@ faute de réponse, à faire valider par Charlotte (voir `a-faire.md`).
 > before the parcel is sent. Delivery time after that depends on the
 > destination.
 >
+> **Tracking**
+>
+> You get a tracking number when your parcel is sent, whichever country it goes
+> to, so you can follow it all the way to your door.
+>
 > **Packaging**
 >
 > I pack originals and prints myself. Pieces to wear are printed to order and
@@ -43,11 +47,12 @@ faute de réponse, à faire valider par Charlotte (voir `a-faire.md`).
 >
 > **If your parcel arrives damaged, or does not arrive**
 >
-> Please tell me as soon as you can: within 14 days of delivery if your parcel
-> arrives damaged, or if it has still not arrived 30 days after it was sent.
-> Write to me at charlottesteenhuis@hotmail.com and I will either refund you or
-> send you another print, artwork or piece to wear, whichever you prefer. This
-> does not affect the rights you have under the law.
+> Start with your tracking number, then tell me as soon as you can: within 14
+> days of delivery if your parcel arrives damaged, or if it has still not
+> arrived 30 days after it was sent. Write to me at
+> charlottesteenhuis@hotmail.com and I will either refund you or send you
+> another print, artwork or piece to wear, whichever you prefer. This does not
+> affect the rights you have under the law.
 
 ## À faire aussi côté Shopify
 
